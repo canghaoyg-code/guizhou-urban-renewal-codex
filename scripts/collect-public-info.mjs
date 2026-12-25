@@ -1,7 +1,7 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { listCandidates,listPages,parseDetail,mergeRecords } from './collector-core.mjs';
+import { listCandidates,listPages,parseDetail,mergeRecords,priority } from './collector-core.mjs';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const dataPath=process.env.DATA_PATH||resolve(root,'public/data/public-info.json');
 const config=JSON.parse(await readFile(process.env.SOURCES_PATH||resolve(root,'scripts/sources.json'),'utf8'));
@@ -33,7 +33,7 @@ async function runSource(source){
     catch(e){stat.errors.push('列表 '+url+': '+e.message);}
   }
   stat.candidates=candidates.size;
-  const chosen=[...candidates.values()].slice(0,maxDetails);
+  const chosen=[...candidates.values()].sort((a,b)=>priority(b)-priority(a)).slice(0,maxDetails);
   if(candidates.size>maxDetails)stat.errors.push('达到详情处理上限，仍有 '+(candidates.size-maxDetails)+' 条待抓取');
   for(const link of chosen){try{const html=await fetchHtml(link.url);const parsed=parseDetail(html,link,source,now);if(parsed.record){records.push(parsed);stat.parsed++;}else if(parsed.irrelevant)stat.irrelevant++;else{stat.detailFailed++;if(stat.errors.length<8)stat.errors.push(link.url+': '+parsed.error);}}
     catch(e){stat.detailFailed++;if(stat.errors.length<8)stat.errors.push(link.url+': '+e.message);}await pause(100);}
@@ -50,12 +50,20 @@ const result=[];let ix=0;
 await Promise.all(Array.from({length:Math.min(4,chosen.length)},async()=>{while(ix<chosen.length){const source=chosen[ix++];result.push(await runSource(source));}}));
 const legacy=seed.schemaVersion===2?seed.legacySamples||[]:[...seed.projects,...seed.policies].filter(r=>!r.verification);
 const verified=seed.schemaVersion===2?seed: {...seed,projects:[],policies:[],lastUpdated:null};
-const records=result.flatMap(x=>x.records);
+// Independently verified discoveries from the official-web search fallback.
+let fallback={projects:[],policies:[]};
+try { if (!process.env.DATA_PATH) fallback=JSON.parse(await readFile(resolve(root,'scripts/verified-discoveries.json'),'utf8')); } catch(e) {if(e.code!=='ENOENT') throw e;}
+function validFallback(r){try{const u=new URL(r.sourceUrl); return u.protocol==='https:' && /(?:^|\.)gov\.cn$|(?:^|\.)court\.gov\.cn$/.test(u.hostname)&&r.title&&r.verification&&r.id&&r.summary;}catch{return false;}}
+const liveRecords=result.flatMap(x=>x.records);
+const seenLive=new Set(liveRecords.map(x=>x.record.sourceUrl));
+const fallbackRecords=['projects','policies'].flatMap(k=>(fallback[k]||[]).filter(validFallback).filter(r=>!seenLive.has(r.sourceUrl)).map(record=>({category:k==='projects'?'project':'policy',record})));
+const records=[...fallbackRecords,...liveRecords];
+
 const projects=mergeRecords(verified.projects,records.filter(x=>x.category==='project').map(x=>x.record));
 const policies=mergeRecords(verified.policies,records.filter(x=>x.category==='policy').map(x=>x.record));
 const sourceReports=[...new Map([...(seed.sourceReports||[]),...result.map(x=>({...x.stat,checkedAt:now}))].map(r=>[r.id,r])).values()];
 const checks=result.map(x=>x.stat);
-const next={...verified,...config,schemaVersion:2,legacySamples:legacy,projects:projects.rows,policies:policies.rows,lastCheckedAt:now,lastUpdated:projects.added+projects.changed+policies.added+policies.changed?now:verified.lastUpdated,sourceReports,run:{checked:checks.length,ok:checks.filter(x=>x.status==='ok').length,partial:checks.filter(x=>x.status==='partial').length,failed:checks.filter(x=>x.status==='failed').length,needsReview:checks.filter(x=>x.status==='needs_review').length,newProjects:projects.added,newPolicies:policies.added,changed:projects.changed+policies.changed,limited}};
+const next={...verified,...config,schemaVersion:2,legacySamples:legacy,projects:projects.rows,policies:policies.rows,lastCheckedAt:now,lastUpdated:projects.added+projects.changed+policies.added+policies.changed?now:verified.lastUpdated,sourceReports,run:{checked:checks.length,ok:checks.filter(x=>x.status==='ok').length,partial:checks.filter(x=>x.status==='partial').length,failed:checks.filter(x=>x.status==='failed').length,needsReview:checks.filter(x=>x.status==='needs_review').length,fallbackVerified:fallbackRecords.length,newProjects:projects.added,newPolicies:policies.added,changed:projects.changed+policies.changed,limited}};
 await writeFile(dataPath+'.tmp',JSON.stringify(next,null,2)+'\n');await rename(dataPath+'.tmp',dataPath);
 console.log(JSON.stringify(next.run));
 if(checks.length&&checks.every(s=>s.status!=='ok'&&s.status!=='partial'))process.exitCode=2;

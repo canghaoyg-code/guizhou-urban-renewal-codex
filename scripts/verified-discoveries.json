@@ -1,0 +1,87 @@
+{
+  "projects": [
+    {
+      "id": "project-court-20261016-shenyi",
+      "title": "贵州申壹物业管理有限公司预重整投资人招募",
+      "sourceName": "全国企业破产重整案件信息网",
+      "sourceUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=884d9f86498049848c0a348607b3792e",
+      "sourceId": "court-reorg",
+      "disclosureDate": "2026-10-16",
+      "city": "贵阳市",
+      "district": "云岩区",
+      "projectType": "存量厂房盘活 / 预重整",
+      "ownerUnit": "贵州申壹物业管理有限公司临时管理人",
+      "address": "云岩区马王庙黎苏路",
+      "currentStatus": "原报名截止日已过；延期未核实",
+      "landUse": "工业划拨用地（公告所载）",
+      "renewalScope": "原厂房、办公房和职工住宅等存量资产；拟探索文创商业街区",
+      "budget": null,
+      "deadline": "原报名截止 2026-11-26 23:59；已报名者方案提交 2026-12-30 17:00",
+      "summary": "法院平台公开招募公告披露云岩旧厂房盘活构想。部分房产权属存在瑕疵、资产被查封且征收款未到位，需独立尽调；本信息不是仍可报名的项目。",
+      "details": [
+        {
+          "label": "公告所列资产",
+          "value": "房产约4671.77㎡，剩余两宗土地合计约2180.02㎡；实际权属需核实"
+        }
+      ],
+      "verification": "2026-12-25 核验法院平台原公告",
+      "attachments": []
+    }
+  ],
+  "policies": [
+    {
+      "id": "policy-gz-20261211-guiyang",
+      "title": "贵州省进一步支持贵阳贵安高质量发展的若干政策措施",
+      "sourceName": "贵州省科学技术厅（转载省政府政策）",
+      "sourceUrl": "https://kjt.guizhou.gov.cn/xwzx/mtjj/202612/t20261211_91196404.html",
+      "sourceId": "gz-kjt-news",
+      "publishDate": "2026-12-11",
+      "issuingBody": "贵州省人民政府",
+      "policyLevel": "省级",
+      "topic": "城市更新、贵阳贵安",
+      "summary": "第十六项提出推进存量城区、老旧房屋及地下管网改造。第十七项鼓励企业与产业基金参与阿哈湖片区文旅等项目建设。",
+      "keyPoints": [
+        "城镇存量住宅、街区、厂区及城中村的改造方向。",
+        "阿哈湖片区的文旅、体育、商业和居住开发机会。"
+      ],
+      "verification": "2026-12-25 人工核对官方转载原文",
+      "attachments": []
+    },
+    {
+      "id": "policy-20260903-renewal-plan",
+      "title": "贵州出台持续推进城市更新行动工作方案（省政府新闻办发布会报道）",
+      "sourceName": "玉屏县融媒体官方门户（动静新闻转载）",
+      "sourceUrl": "https://www.yp.gov.cn/contents/2026/09/03/receive-c3320e5e-9564-45d3-885a-ad5eedda3cce.html",
+      "sourceId": "yp-gov-news",
+      "publishDate": "2026-09-03",
+      "policyLevel": "省级政策报道",
+      "issuingBody": "省政府新闻办发布会；政策文件原文待补",
+      "topic": "城市更新、社会资本、片区运营",
+      "summary": "发布会解读未来五年城市更新工作方案，市场活力类项目鼓励引入社会资本，运营收益平衡须贯穿项目全过程。",
+      "keyPoints": [
+        "低效楼宇、商业街区、旧厂区等市场型更新需关注社会资本参与机制。",
+        "规划、土地、审批及融资四类政策支持。"
+      ],
+      "verification": "2026-12-25 核验官方门户报道；非政策文件原文",
+      "attachments": []
+    },
+    {
+      "id": "policy-20260903-pilot",
+      "title": "贵州“十五五”城市片区更新工作及四处试点（省政府新闻办发布会报道）",
+      "sourceName": "玉屏县融媒体官方门户",
+      "sourceUrl": "https://www.yp.gov.cn/contents/2026/09/03/receive-f16a3b18-2500-4545-ae0f-32a6c9b8ab00.html",
+      "sourceId": "yp-gov-news",
+      "publishDate": "2026-09-03",
+      "policyLevel": "省级政策报道",
+      "issuingBody": "省政府新闻办发布会",
+      "topic": "片区更新、试点运营",
+      "summary": "发布会披露四处试点：贵阳文昌阁、遵义丁字口朝阳、六盘水荷城与安顺顾府街，强调片区策划与持续运营。",
+      "keyPoints": [
+        "四个试点属于政策实施线索，并非招标公告。",
+        "重点关注传统商业、历史文化保护、产业功能等七类片区。"
+      ],
+      "verification": "2026-12-25 核验官方门户报道；非政策文件原文",
+      "attachments": []
+    }
+  ]
+}

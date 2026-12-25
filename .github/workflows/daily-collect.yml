@@ -34,7 +34,7 @@ jobs:
         timeout-minutes: 35
         env:
           SOURCE_IDS: ${{ github.ref != 'refs/heads/main' && 'gz-kjt-news,gz-fgw,gz-ggzy,gy-ggzy' || '' }}
-          MAX_DETAILS: ${{ github.ref != 'refs/heads/main' && '8' || '60' }}
+          MAX_DETAILS: ${{ github.ref != 'refs/heads/main' && '60' || '60' }}
         run: |
           set +e
           npm run collect

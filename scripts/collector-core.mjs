@@ -30,6 +30,7 @@ export function listCandidates(html,base,source) {
   (detailPattern.test(x.url) || terms.test(x.title)) &&
   (!source.national || locale.test(x.title)) && !/网站地图|联系我们|信息公开指南|网站年报|领导简介/.test(x.title));
 }
+export function priority(link) {return (terms.test(link.title)?100:0)+(policyTerms.test(link.title)?25:0)+(projectTerms.test(link.title)?10:0);}
 export function listPages(html,base) {
   return links(html,base).filter(x=>sameHost(x.url,base)&&/^(下一页|下页|\d{1,2}|更多[>»]?)$/.test(x.title)&&/index(?:_\d+)?\.html|[?&]page(?:no|num)?=/i.test(x.url));
 }

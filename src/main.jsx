@@ -135,7 +135,7 @@ function App() {
 
       <section className="health-panel" aria-label="采集运行状态">
         <h2>采集健康状态</h2>
-        {info.run ? <><p>{info.run.limited?'局部测试':'最近一轮'}：成功 {info.run.ok} · 部分成功 {info.run.partial} · 失败 {info.run.failed} · 待排查 {info.run.needsReview}；新增项目 {info.run.newProjects} / 政策 {info.run.newPolicies}，变更 {info.run.changed}</p>
+        {info.run ? <><p>{info.run.limited?'局部测试':'最近一轮'}：成功 {info.run.ok} · 部分成功 {info.run.partial} · 失败 {info.run.failed} · 待排查 {info.run.needsReview}；新增项目 {info.run.newProjects} / 政策 {info.run.newPolicies}，变更 {info.run.changed}；备用核验资料 {info.run.fallbackVerified||0} 条</p>
         {(info.run.failed+info.run.partial+info.run.needsReview)>0&&<p className="health-warning">存在未覆盖来源，不能认定没有新公告。</p>}</> : <p>尚无新版自动采集结果；已核验的记录仍可查看。</p>}
         </section>
       <section className="toolbar" aria-label="信息检索">
