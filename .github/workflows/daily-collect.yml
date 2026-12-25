@@ -1,39 +1,58 @@
 name: Daily public information collect
-
 on:
   push:
-    branches:
-      - main
+    branches: [main, policy-collector-v2]
   schedule:
     - cron: '0 1 * * *'
   workflow_dispatch:
-
+  pull_request:
 permissions:
   contents: write
-
+concurrency:
+  group: public-info-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   collect-and-deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-
-      - name: Install dependencies
-        run: npm ci
-
+      - run: npm ci
+      - name: Regression tests
+        run: node --test scripts/*.test.mjs
+      - name: Restore last published history
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git fetch --depth=1 origin gh-pages
+          git show FETCH_HEAD:data/public-info.json > /tmp/previous-public-info.json
+          node scripts/restore-history.mjs
       - name: Collect public information
-        run: npm run collect
-
-      - name: Build
-        run: npm run build
-
+        id: collect
+        timeout-minutes: 35
+        env:
+          SOURCE_IDS: ${{ github.ref != 'refs/heads/main' && 'gz-kjt-news,gz-fgw,gz-ggzy,gy-ggzy' || '' }}
+          MAX_DETAILS: ${{ github.ref != 'refs/heads/main' && '8' || '60' }}
+        run: |
+          set +e
+          npm run collect
+          status=$?
+          set -e
+          if [ "$status" = 2 ]; then
+            echo "failed=true" >> "$GITHUB_OUTPUT"
+          elif [ "$status" != 0 ]; then
+            exit "$status"
+          fi
+      - name: Build and verify desktop/mobile payload
+        run: npm run build && node scripts/verify-build.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-info-test
+          path: dist/
       - name: Deploy GitHub Pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -44,5 +63,10 @@ jobs:
           git checkout -b gh-pages
           touch .nojekyll
           git add .
-          git commit -m "Deploy public information"
+          git commit -m "Deploy public information with source health"
           git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+      - name: Flag a failed collection
+        if: steps.collect.outputs.failed == 'true'
+        run: |
+          echo "::error::Collection failed or no source could be verified; historical records and failure status were retained."
+          exit 1

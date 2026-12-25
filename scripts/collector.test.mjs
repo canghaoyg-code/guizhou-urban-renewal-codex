@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {listCandidates,listPages,parseDetail,mergeRecords,canonical} from './collector-core.mjs';
+const source={id:'test',name:'测试来源',level:'省级'};
+const url='https://test.gov.cn/news/202612/t20261211_12345.html';
+const link={url,title:'某地支持高质量发展的若干政策措施'};
+const body='<html><meta name="PubDate" content="2026-12-11"><h1>某地支持高质量发展的若干政策措施</h1><p>明确支持贵阳贵安实施城市更新行动，高质量推进老旧小区建设改造并改善居民生活环境。</p><p>鼓励社会资本依法参与相关项目，并加强公共设施的运维管理和后续资金保障。</p><a href="a.pdf">原文附件</a></html>';
+test('无关键词标题也能进入详情，正文相关才收录',()=>{assert.equal(listCandidates('<a href="'+url+'">某地支持高质量发展的若干政策措施</a>','https://test.gov.cn/',source).length,1);const p=parseDetail(body,link,source,'2026-12-25');assert.equal(p.category,'policy');assert.equal(p.record.publishDate,'2026-12-11');assert.equal(p.record.attachments[0].url,'https://test.gov.cn/news/202612/a.pdf');});
+test('空正文与失效详情不会伪造记录',()=>{assert.ok(parseDetail('<h1>城市更新政策</h1>',link,source,'2026-12-25').error);});
+test('历史留存，新条目入库，重复不虚增，日期不漂移',()=>{const r=parseDetail(body,link,source,'2026-12-25').record;const one=mergeRecords([], [r]);assert.equal(one.added,1);const two=mergeRecords(one.rows,[{...r,lastVerifiedAt:'2026-12-26'}]);assert.equal(two.added,0);assert.equal(two.changed,0);assert.equal(two.rows[0].publishDate,'2026-12-11');assert.equal(mergeRecords(two.rows,[]).rows.length,1);});
+test('分页和归一化链接',()=>{assert.equal(listPages('<a href="index_1.html">下一页</a>','https://test.gov.cn/list/',source).length,1);assert.equal(canonical(url+'?utm_source=x#anchor'),url);});
+test('无日期不默认今天',()=>{const r=parseDetail(body.replace(/<meta[^>]+>/,''),{...link,url:'https://test.gov.cn/detail?id=1'},source,'2026-12-25').record;assert.equal(r.publishDate,null);});
