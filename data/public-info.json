@@ -1,0 +1,1067 @@
+{
+  "projectSources": [
+    {
+      "id": "gz-ggzy",
+      "name": "贵州省公共资源交易中心",
+      "url": "https://ggzy.guizhou.gov.cn/",
+      "scope": "招标公告、中标结果、变更公告",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "gy-ggzy",
+      "name": "贵阳市公共资源交易中心",
+      "url": "https://ggzy.guiyang.gov.cn/",
+      "scope": "工程建设、政府采购、公示公告",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "gz-housing",
+      "name": "贵州省住房和城乡建设厅",
+      "url": "https://zfcxjst.guizhou.gov.cn/",
+      "scope": "城市更新、老旧小区、住建公示",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "gy-gov-notice",
+      "name": "贵阳市人民政府公示公告",
+      "url": "https://www.guiyang.gov.cn/zwgk/",
+      "scope": "市级公告、区县公告转载、项目线索",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "gy-gov-news",
+      "name": "贵阳市人民政府政务动态",
+      "url": "https://www.guiyang.gov.cn/zwgk/zwgkxwdt/",
+      "scope": "会议、调研、推进会、部门动态",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "huaxi-notice",
+      "name": "花溪区人民政府通知公告",
+      "url": "https://www.huaxi.gov.cn/xwzx/tzgg/",
+      "scope": "批前公示、划拨公示、城中村改造公告",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "huaxi-news",
+      "name": "花溪区人民政府新闻动态",
+      "url": "https://www.huaxi.gov.cn/xwzx/hxyw/",
+      "scope": "区级会议、部门动态、街区更新线索",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "yunyan-gov",
+      "name": "云岩区人民政府门户",
+      "url": "https://www.yunyan.gov.cn/",
+      "scope": "老城更新、三马片区、区级公告和新闻",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "nanming-gov",
+      "name": "南明区人民政府门户",
+      "url": "https://www.nanming.gov.cn/",
+      "scope": "背街小巷、片区更新、区级公告和新闻",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "guanshanhu-gov",
+      "name": "观山湖区人民政府门户",
+      "url": "https://www.guanshanhu.gov.cn/",
+      "scope": "新区配套、公共服务、区级公告和新闻",
+      "cadence": "每日自动抓取"
+    },
+    {
+      "id": "gz-zrzy",
+      "name": "贵州省自然资源厅",
+      "url": "https://zrzy.guizhou.gov.cn/",
+      "scope": "土地、规划与自然资源公示",
+      "cadence": "每日监测"
+    },
+    {
+      "id": "gz-procurement",
+      "name": "贵州省政府采购网",
+      "url": "http://www.ccgp-guizhou.gov.cn/",
+      "scope": "政府采购公告；可能需专用接口",
+      "cadence": "每日监测"
+    },
+    {
+      "id": "gz-tender",
+      "name": "贵州省招标投标公共服务平台",
+      "url": "http://ztb.guizhou.gov.cn/",
+      "scope": "工程招标、中标、变更；可能需专用接口",
+      "cadence": "每日监测"
+    },
+    {
+      "id": "cn-procurement",
+      "name": "中国政府采购网地方公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/",
+      "scope": "贵州地区政府采购公告",
+      "cadence": "每日监测",
+      "national": true
+    },
+    {
+      "id": "gy-housing",
+      "name": "贵阳市住房和城乡建设局",
+      "url": "https://zfcxjsj.guiyang.gov.cn/",
+      "scope": "城市更新、案场公示、住建项目",
+      "cadence": "每日监测"
+    },
+    {
+      "id": "gy-kaiyang",
+      "name": "开阳县人民政府",
+      "url": "https://www.kaiyang.gov.cn/",
+      "scope": "县级规划建设与采购公告",
+      "cadence": "每日监测"
+    },
+    {
+      "id": "gy-en-urban",
+      "name": "贵阳市政府英文站住建栏目",
+      "url": "https://english.guiyang.gov.cn/zhujianju/",
+      "scope": "补充核验城市建设报道；非采购原始公告",
+      "cadence": "每日监测"
+    },
+    {
+      "id": "court-reorg",
+      "name": "全国企业破产重整案件信息网",
+      "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggdh?lx=0",
+      "scope": "贵州存量资产与重整投资人招募；动态列表需备用检索",
+      "cadence": "每日监测",
+      "national": true
+    }
+  ],
+  "policySources": [
+    {
+      "id": "gz-gov-policy",
+      "name": "贵州省人民政府政策文件",
+      "url": "https://www.guizhou.gov.cn/zwgk/zcwj/",
+      "scope": "省级政策、通知、实施意见",
+      "cadence": "每日自动抓取",
+      "level": "省级"
+    },
+    {
+      "id": "gz-housing-policy",
+      "name": "贵州省住房和城乡建设厅政策",
+      "url": "https://zfcxjst.guizhou.gov.cn/zwgk/xxgkml/zcwj/",
+      "scope": "住建领域政策、规范、通知",
+      "cadence": "每日自动抓取",
+      "level": "省级"
+    },
+    {
+      "id": "gy-gov-policy",
+      "name": "贵阳市人民政府政策文件",
+      "url": "https://www.guiyang.gov.cn/zwgk/zcwj/",
+      "scope": "市级政策、规范性文件、实施方案",
+      "cadence": "每日自动抓取",
+      "level": "市级或区县级"
+    },
+    {
+      "id": "gy-gov-meeting",
+      "name": "贵阳市人民政府会议动态",
+      "url": "https://www.guiyang.gov.cn/zwgk/zwgkxwdt/",
+      "scope": "政府会议、专题会、工作推进会",
+      "cadence": "每日自动抓取",
+      "level": "市级或区县级"
+    },
+    {
+      "id": "gz-gov-news",
+      "name": "贵州省人民政府新闻动态",
+      "url": "https://www.guizhou.gov.cn/home/gzyw/",
+      "scope": "省级会议、新闻发布、政策趋势",
+      "cadence": "每日自动抓取",
+      "level": "省级"
+    },
+    {
+      "id": "gz-drc-news",
+      "name": "贵州省发展改革委政务要闻",
+      "url": "https://drc.guizhou.gov.cn/xwzx/zwyw/",
+      "scope": "项目谋划、城镇化、投资和会议线索",
+      "cadence": "每日自动抓取",
+      "level": "省级"
+    },
+    {
+      "id": "huaxi-policy",
+      "name": "花溪区人民政府政策文件",
+      "url": "https://www.huaxi.gov.cn/zwgkgb/",
+      "scope": "区级政策、政府公报、征求意见",
+      "cadence": "每日自动抓取",
+      "level": "市级或区县级"
+    },
+    {
+      "id": "gz-kjt-news",
+      "name": "贵州省科技厅·科技要闻",
+      "url": "https://kjt.guizhou.gov.cn/xwzx/mtjj/",
+      "scope": "跨部门政策转载；已核到12月11日贵阳贵安政策",
+      "cadence": "每日监测",
+      "level": "省级"
+    },
+    {
+      "id": "gz-fgw",
+      "name": "贵州省发展改革委",
+      "url": "https://fgw.guizhou.gov.cn/",
+      "scope": "投资、规划、城镇化、项目政策",
+      "cadence": "每日监测",
+      "level": "省级"
+    },
+    {
+      "id": "gz-jgsw",
+      "name": "贵州省机关事务管理局·省级要闻",
+      "url": "https://jgsw.guizhou.gov.cn/xwzxx/szyw/",
+      "scope": "省级报告、政策与城市建设",
+      "cadence": "每日监测",
+      "level": "省级"
+    },
+    {
+      "id": "yp-gov-news",
+      "name": "玉屏县融媒体官方门户",
+      "url": "https://www.yp.gov.cn/",
+      "scope": "省级发布会及政策转载核验",
+      "cadence": "每日监测",
+      "level": "省级转载"
+    }
+  ],
+  "schemaVersion": 2,
+  "lastUpdated": "2026-12-26T01:32:57.984Z",
+  "lastCheckedAt": "2026-12-26T07:00:02.648Z",
+  "legacySamples": [
+    {
+      "id": "gy-yunyan-community-renewal",
+      "title": "云岩区老旧小区配套设施更新项目",
+      "sourceName": "贵阳市住房和城乡建设局",
+      "sourceUrl": "https://zfcxjsj.guiyang.gov.cn/",
+      "city": "贵阳",
+      "district": "云岩区",
+      "projectType": "老旧小区更新",
+      "disclosureDate": "2026-05-12",
+      "ownerUnit": "云岩区住房和城乡建设局",
+      "address": "贵阳市云岩区毓秀路、威清路周边",
+      "currentStatus": "公示中",
+      "landUse": "居住 / 社区配套",
+      "renewalScope": "道路、排水、照明、便民服务点、公共空间微更新",
+      "summary": "项目覆盖成熟居住片区，当前页面只保留项目基础档案，用于判断是否值得进入后续人工核验。",
+      "details": [
+        {
+          "label": "实施主体",
+          "value": "云岩区住房和城乡建设局"
+        },
+        {
+          "label": "建设地点",
+          "value": "毓秀路、威清路周边成熟社区"
+        },
+        {
+          "label": "建设内容",
+          "value": "小区道路、排水、照明、公共空间与便民服务设施更新"
+        },
+        {
+          "label": "当前阶段",
+          "value": "方案公示"
+        },
+        {
+          "label": "资料状态",
+          "value": "基础字段已整理，待核对公示原文附件"
+        }
+      ]
+    },
+    {
+      "id": "gy-nanming-street-renewal",
+      "title": "南明区背街小巷环境整治与运营维护项目",
+      "sourceName": "贵阳市公共资源交易中心",
+      "sourceUrl": "https://ggzy.guiyang.gov.cn/",
+      "city": "贵阳",
+      "district": "南明区",
+      "projectType": "背街小巷更新",
+      "disclosureDate": "2026-05-08",
+      "ownerUnit": "南明区综合行政执法局",
+      "address": "贵阳市南明区花果园、湘雅片区",
+      "currentStatus": "采购公告",
+      "landUse": "商业 / 居住混合",
+      "renewalScope": "街面整治、照明、摊位秩序、垃圾收运、慢行空间",
+      "summary": "项目以街巷环境和运营维护为主，适合作为每日公示线索的标准化基础信息样本。",
+      "details": [
+        {
+          "label": "实施主体",
+          "value": "南明区综合行政执法局"
+        },
+        {
+          "label": "服务范围",
+          "value": "花果园、湘雅片区背街小巷"
+        },
+        {
+          "label": "建设内容",
+          "value": "街面秩序、照明、垃圾收运、慢行空间与日常运营维护"
+        },
+        {
+          "label": "当前阶段",
+          "value": "采购公告"
+        },
+        {
+          "label": "资料状态",
+          "value": "基础字段已整理，待补充项目编号和采购文件链接"
+        }
+      ]
+    },
+    {
+      "id": "zunyi-oldtown-parking",
+      "title": "遵义老城公共停车设施改造项目",
+      "sourceName": "贵州省公共资源交易中心",
+      "sourceUrl": "https://ggzy.guizhou.gov.cn/",
+      "city": "遵义",
+      "district": "红花岗区",
+      "projectType": "公共设施更新",
+      "disclosureDate": "2026-05-03",
+      "ownerUnit": "遵义市红花岗区城市管理局",
+      "address": "遵义市红花岗区老城核心片区",
+      "currentStatus": "线索入库",
+      "landUse": "公共服务 / 交通设施",
+      "renewalScope": "小型停车场、错峰停车、道闸、慢充设施、导视系统",
+      "summary": "项目保留为公共设施更新类样本，等待每日抓取任务补充真实公告详情。",
+      "details": [
+        {
+          "label": "实施主体",
+          "value": "遵义市红花岗区城市管理局"
+        },
+        {
+          "label": "建设地点",
+          "value": "红花岗区老城核心片区"
+        },
+        {
+          "label": "建设内容",
+          "value": "停车点改造、错峰停车组织、道闸与导视系统"
+        },
+        {
+          "label": "当前阶段",
+          "value": "线索入库"
+        },
+        {
+          "label": "资料状态",
+          "value": "待抓取原文并核对权属边界"
+        }
+      ]
+    },
+    {
+      "id": "gz-urban-renewal-policy",
+      "title": "贵州省城市更新相关政策线索",
+      "sourceName": "贵州省人民政府",
+      "sourceUrl": "https://www.guizhou.gov.cn/zwgk/zcwj/",
+      "publishDate": "2026-05-10",
+      "issuingBody": "贵州省人民政府及相关部门",
+      "policyLevel": "省级政策",
+      "topic": "城市更新",
+      "summary": "用于跟踪城市更新、老旧小区、公共服务设施补短板等政策方向，为项目线索判断提供政策依据。",
+      "keyPoints": [
+        "关注城市更新、老旧小区、公共服务设施补短板等关键词。",
+        "每日抓取政策页面后保留标题、发布日期、发布单位和原文链接。",
+        "后续可按政策主题反向匹配项目类型。"
+      ]
+    },
+    {
+      "id": "gz-housing-policy-line",
+      "title": "贵州省住房城乡建设领域政策线索",
+      "sourceName": "贵州省住房和城乡建设厅",
+      "sourceUrl": "https://zfcxjst.guizhou.gov.cn/",
+      "publishDate": "2026-05-09",
+      "issuingBody": "贵州省住房和城乡建设厅",
+      "policyLevel": "部门政策",
+      "topic": "住建 / 公共空间 / 老旧小区",
+      "summary": "用于沉淀住建领域与城市更新、社区配套、公共空间改造相关的政策文件。",
+      "keyPoints": [
+        "优先收集标题中包含城市更新、老旧小区、完整社区、公共设施的政策。",
+        "政策详情页保留原文链接，便于人工复核。",
+        "页面只展示政策详情，不做资金预算判断。"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-991a77936380e0f8",
+      "title": "开阳县：推动城市更新 建设宜居家园",
+      "sourceName": "开阳县人民政府",
+      "sourceUrl": "https://www.kaiyang.gov.cn/xwzx/bmdt/202612/t20261204_91176662.html",
+      "sourceId": "gy-kaiyang",
+      "firstSeenAt": "2026-12-25T14:46:05.018Z",
+      "lastVerifiedAt": "2026-12-26T07:00:02.648Z",
+      "verification": "正文已解析",
+      "attachments": [],
+      "bodyExcerpt": "近日，走进开阳县佳居苑二期老旧小区配套基础设施建设项目现场，挖机正在对管道工程进行有序开挖，工人正在对原有人行道地砖进行拆除和清运，现场一派忙碌景象。\n据介绍，这是开阳县今年开工建设的2个老旧小区配套基础设施建设项目之一，通过积极争取中央预算内资金，对小区内部及周边雨水管网、污水管网、给水管网、弱电管网、照明工程等进行改造，同时改造提升人行道22052.93㎡、道路路面26921.38㎡、人行道栏杆8693m等，安装照明路灯189盏，总体惠及群众301户。\n\n据施工单位紫江建筑工程有限公司有关现场负责人介绍，项目红线范围内红军路金博广场至屠宰场段是开阳县城东面进出城的重要通道，大车较多、车流人流密集，但路面坑洼、缺乏人行通道，此次项目的实施，除了改造提升佳居苑二期及周边人居环境，还将对该路段进行车行道和人行道改造，并安装护栏、照明设施，极大提升车辆、人员通行便利性、安全性。\n在瑞安小区配套项目建设现场，工人正在通过搭设脚手架，对楼栋外墙存在空鼓、破损的部分进行剔凿，预计将改造瓷砖脱落面积28417.5㎡、楼栋墙面2100㎡，后续还将对小区内部及周边雨水管、弱电管网、屋面防水、落水管、路面、路灯、盖板沟、绿化等进行改造提升，涉及改造户数660户，工程的实施，将逐步消除群众居住、出行安全隐患，提升群众居住品质。\n城市更新工作既是民生工程、更是民心工程。该项目周边开阳县第四小学共有师生1780余人，因学校门口水厂路较窄，遇上下学高峰，人流车流拥堵严重，师生和附近居民通行存在安全隐患。因此，开阳县城更中心在项目包装、谋划、建设过程中，始终把回应群众关切、解决突出问题作为重点，结合群众诉求和实际，及时将学校周边石油公司宿舍至水厂路道路改造工程纳入项目实施范围，通过道路新建、改造和提升，打通开阳四小与磷都大道新的连接通道，大幅改善开阳四小1780余名师生和周边居民的出行环境。\n自2021年以来，开阳县始终将城市更新作为增强城市功能品质、提升群众“三感指数”的重要抓手，累计实施城市更新项目54个，总投资3.58亿元，涵盖棚户区改造项目3个、棚户区配套基础设施建设项目12个、老旧小区及配套基础设施建设项目39个，累计改造棚户区5336户、老旧小区8183户，有效改善群众居住条件和城镇人居环境，各类老旧小区通过改造和提升，成为了群众的“宜居家园”“幸福家园”。\n\n\n\n\n\n\n\n\n\n\n\n",
+      "summary": "近日，走进开阳县佳居苑二期老旧小区配套基础设施建设项目现场，挖机正在对管道工程进行有序开挖，工人正在对原有人行道地砖进行拆除和清运，现场一派忙碌景象。",
+      "disclosureDate": "2026-12-07",
+      "city": "开阳",
+      "district": null,
+      "projectType": "老旧小区",
+      "ownerUnit": null,
+      "address": null,
+      "currentStatus": "待核实",
+      "landUse": null,
+      "renewalScope": null,
+      "budget": null,
+      "deadline": null,
+      "details": []
+    },
+    {
+      "id": "project-gz-20261117-land-promotion",
+      "title": "贵州省2026年存量土地资产及房地产用地推介（5宗省级存量资产）",
+      "sourceName": "贵州省自然资源厅",
+      "sourceUrl": "https://zrzy.guizhou.gov.cn/wzgb/xwzx/xtyw1/202611/t20261117_91110109.html",
+      "sourceId": "gz-zrzy",
+      "disclosureDate": "2026-11-17",
+      "city": "贵阳市、六盘水市、安顺市、铜仁市、黔东南州",
+      "district": "多地",
+      "projectType": "存量土地资产盘活 / 招商推介",
+      "ownerUnit": "贵州省自然资源厅、贵阳市自然资源和规划局（活动主办）",
+      "address": "云岩区新添大道304号、钟山区明湖路、黄果树郎宫景区、凯里赖坡基地、碧江川硐组团",
+      "currentStatus": "2026-11-12 推介会已举行；具体地块当前出让、招商或报名状态待核实",
+      "landUse": "以逐宗法定规划及正式出让公告为准",
+      "renewalScope": "5宗省级存量土地合计约579.51亩；另推介贵阳30宗经营性地块",
+      "budget": null,
+      "deadline": null,
+      "summary": "省、市自然资源部门公布了五宗存量资产的区位与潜在开发方向，包括贵阳云岩康养与社区配套、黄果树温泉度假及酒店民宿等。该报道不构成交易公告，具体权属、价格及当前开放状态仍需核实。",
+      "details": [
+        {
+          "label": "贵阳",
+          "value": "云岩区新添大道304号地块：康养、社区配套及产教融合方向"
+        },
+        {
+          "label": "六盘水/安顺",
+          "value": "明湖路地块：居住康养及商业；黄果树郎宫景区地块：温泉度假、酒店民宿"
+        },
+        {
+          "label": "凯里/铜仁",
+          "value": "赖坡基地地块：物流仓储和工业；川硐组团地块：居住及商业配套"
+        }
+      ],
+      "verification": "2026-12-26 备用搜索核验官方原文（活动报道，非正式交易公告）",
+      "attachments": []
+    },
+    {
+      "id": "project-court-20261016-shenyi",
+      "title": "贵州申壹物业管理有限公司预重整投资人招募",
+      "sourceName": "全国企业破产重整案件信息网",
+      "sourceUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=884d9f86498049848c0a348607b3792e",
+      "sourceId": "court-reorg",
+      "disclosureDate": "2026-10-16",
+      "city": "贵阳市",
+      "district": "云岩区",
+      "projectType": "存量厂房盘活 / 预重整",
+      "ownerUnit": "贵州申壹物业管理有限公司临时管理人",
+      "address": "云岩区马王庙黎苏路",
+      "currentStatus": "原报名截止日已过；延期未核实",
+      "landUse": "工业划拨用地（公告所载）",
+      "renewalScope": "原厂房、办公房和职工住宅等存量资产；拟探索文创商业街区",
+      "budget": null,
+      "deadline": "原报名截止 2026-11-26 23:59；已报名者方案提交 2026-12-30 17:00",
+      "summary": "法院平台公开招募公告披露云岩旧厂房盘活构想。部分房产权属存在瑕疵、资产被查封且征收款未到位，需独立尽调；本信息不是仍可报名的项目。",
+      "details": [
+        {
+          "label": "公告所列资产",
+          "value": "房产约4671.77㎡，剩余两宗土地合计约2180.02㎡；实际权属需核实"
+        }
+      ],
+      "verification": "2026-12-25 核验法院平台原公告",
+      "attachments": []
+    }
+  ],
+  "policies": [
+    {
+      "id": "policy-gz-20261211-guiyang",
+      "title": "贵州省进一步支持贵阳贵安高质量发展的若干政策措施",
+      "sourceName": "贵州省科学技术厅（转载省政府政策）",
+      "sourceUrl": "https://kjt.guizhou.gov.cn/xwzx/mtjj/202612/t20261211_91196404.html",
+      "sourceId": "gz-kjt-news",
+      "publishDate": "2026-12-11",
+      "issuingBody": "贵州省人民政府",
+      "policyLevel": "省级",
+      "topic": "城市更新、贵阳贵安",
+      "summary": "第十六项提出推进存量城区、老旧房屋及地下管网改造。第十七项鼓励企业与产业基金参与阿哈湖片区文旅等项目建设。",
+      "keyPoints": [
+        "城镇存量住宅、街区、厂区及城中村的改造方向。",
+        "阿哈湖片区的文旅、体育、商业和居住开发机会。"
+      ],
+      "verification": "2026-12-25 人工核对官方转载原文",
+      "attachments": []
+    },
+    {
+      "id": "policy-19a66ec921901241",
+      "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "sourceName": "贵州省机关事务管理局·省级要闻",
+      "sourceUrl": "http://jgsw.guizhou.gov.cn/xwzxx/szyw/202612/t20261211_91196450.html",
+      "sourceId": "gz-jgsw",
+      "firstSeenAt": "2026-12-25T14:46:05.018Z",
+      "lastVerifiedAt": "2026-12-26T07:00:02.648Z",
+      "verification": "正文已解析",
+      "attachments": [],
+      "bodyExcerpt": "中央经济工作会议在北京举行\n习近平发表重要讲话 李强作总结讲话\n赵乐际王沪宁蔡奇丁薛祥李希出席会议 \n中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席会议。\n习近平在重要讲话中总结2026年经济工作，分析当前经济形势，部署2027年经济工作。李强作总结讲话，对贯彻落实习近平总书记重要讲话精神、做好明年经济工作提出要求。\n会议指出，今年以来，以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，统筹国内国际两个大局，统筹发展和安全，推动党和国家事业取得新进展新成效。我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化，民生保障力度加大，安全屏障持续筑牢，社会大局保持稳定，实现“十五五”良好开局。\n会议认为，当前，我国经济发展环境出现许多新变化。世界百年变局加速演进，大国关系牵动国际形势，国际形势演变深刻影响国内发展。我国经济处在转型发展的关键时期，稳增长、调结构、防风险、惠民生需要克服不少困难。我们要把握新情况，争取主动权。必须看到，我国市场潜力巨大，产业体系完整，人才资源雄厚，基础设施完备，新动能增势强劲，经济发展基础稳、韧性强、后劲足的综合优势突出。特别是有党中央坚强领导，有中国特色社会主义制度优势，我们一定能够不断续写“两大奇迹”新篇章。\n会议强调，做好明年经济工作，要以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，完整准确全面贯彻新发展理念，加快构建新发展格局，着力推动高质量发展，坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，主动适应引领新一轮科技革命和产业变革，增强发展动力，激发社会活力，畅通经济循环，持续防范化解重点领域风险，加力稳就业、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展，保持社会和谐稳定，以实际行动迎接党的二十一大胜利召开。\n会议指出，要实施更加积极有效的财政政策。保持适当的财政赤字、债务规模和财政支出强度。优化财政支出结构，加大对地方转移支付力度，兜牢基层“三保”底线。健全增收节支机制，严肃财经纪律，提高资金使用效益。坚持党政",
+      "summary": "构建房地产发展新模式是推动经济转型发展的一项重要举措，要坚定不移控增量、分类施策去库存，完善住房需求支持政策，鼓励地方积极探索城市更新可持续发展模式，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。",
+      "publishDate": "2026-12-11",
+      "issuingBody": null,
+      "policyLevel": "省级",
+      "topic": "城市更新",
+      "keyPoints": [
+        "构建房地产发展新模式是推动经济转型发展的一项重要举措，要坚定不移控增量、分类施策去库存，完善住房需求支持政策，鼓励地方积极探索城市更新可持续发展模式，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场"
+      ]
+    },
+    {
+      "id": "policy-a91e8ded044bf80d",
+      "title": "《开阳县人民政府关于调整在特定区域和时间禁止燃放烟花爆竹的通知》政策解读",
+      "sourceName": "开阳县人民政府",
+      "sourceUrl": "https://www.kaiyang.gov.cn/zwgk/zcjd/wzjd/202611/t20261130_91152582.html",
+      "sourceId": "gy-kaiyang",
+      "firstSeenAt": "2026-12-25T14:46:05.018Z",
+      "lastVerifiedAt": "2026-12-26T07:00:02.648Z",
+      "verification": "正文已解析",
+      "attachments": [],
+      "bodyExcerpt": "一、背景依据与出台目的\n政策背景：烟花爆竹燃放易引发火灾爆炸、人身伤害和噪声、大气污染等问题，是安全治理和生态环境管控的重点领域。2020版通告实施多年，需结合县城建成区发展和管理需要修订，理顺禁限放规则、回归上位法、减轻社会管控负担。\n法律依据：依据《中华人民共和国治安管理处罚法》《烟花爆竹安全管理条例》《贵阳市烟花爆竹安全管理办法》等法律法规，结合城区建设实际，经县人民政府研究制定本通知。\n1.防范燃放引发火灾、爆炸等事故，减少噪声和大气污染，保障群众生命财产安全和县域人居环境。\n2.守住安全环保底线，尊重春节民俗，适度优化管控，简化表述、回归上位法，减轻行政相对人负担。\n3.重点解决学校、医院、山林、油气站、变电设施、地下管网、楼道阳台等地点燃放隐患，集中燃放造成的噪声和空气污染，以及禁限放边界模糊、婚丧嫁娶和未成年人燃放追责不清等问题。\n二、主要内容与管控措施\n1.禁放地点：文物保护单位、交通枢纽、易燃易爆单位、输变电保护区、医疗机构、学校、敬老院、山林防火区、人员密集场所、桥梁隧道及地下空间、住宅楼道阳台窗口、饮用水源保护区等13类地点全年禁止燃放；大气国控监测站点周边1公里范围内，除夕至正月十五除外。\n2.限放区域：县城建成区面积15.3平方公里，四至边界以《开阳县县城烟花爆竹限放区域图》为准。\n3.燃放时间：限放区仅农历除夕零时至次年正月十五日二十四时允许燃放，其余时间一律禁止。\n4.大型焰火：焰火晚会等大型燃放活动实行公安许可，未经许可不得举办。\n5.责任与举报：婚丧嫁娶等民俗活动由举办者担责，未成年人违规燃放由监护人担责；单位和个人可向县公安局、县应急管理局举报违法线索，信息保密、有功奖励。\n三、实施步骤与执行标准\n1.发布施行：2026年11月19日起施行，2020年8月1日起旧通告同时废止。\n2.宣传告知：公安、应急及属地乡镇（街道）进社区、小区、学校、商超解读限放政策，公示限放区域图。\n3.巡查管控：常态化巡查13类禁放点位；除夕至正月十五加强限放区巡逻，其余时间查处违规燃放行为。\n4.线索处置：受理举报线索，核查处置非法生产、经营、储存、运输、燃放行为，落实保密和奖励。\n5.处罚标准：违规燃放由公安机关责令停止，处100元以上500元以下罚款；构成治安违法的依法予以治安处罚，造成损失承担民事赔偿，涉嫌犯罪追究刑事责任。\n四、涉及范围与注意事",
+      "summary": "一、背景依据与出台目的\n政策背景：烟花爆竹燃放易引发火灾爆炸、人身伤害和噪声、大气污染等问题，是安全治理和生态环境管控的重点领域。2020版通告实施多年，需结合县城建成区发展和管理需要修订，理顺禁限放规则、回归上位法、减轻社会管控负担。\n法律依据：依据《中华人民共和国治安管理处罚法》《烟花爆竹安全管理条例》《贵阳市烟花爆竹安全管理办法》等法律法规，结合城区建设实际，经县人民政府研究制定本通知。\n1.防范燃放引发火灾、爆炸等事故，减少噪声和大气污染，保障群众",
+      "publishDate": "2026-11-30",
+      "issuingBody": null,
+      "policyLevel": "待核实",
+      "topic": "地下管网",
+      "keyPoints": [
+        "3.重点解决学校、医院、山林、油气站、变电设施、地下管网、楼道阳台等地点燃放隐患，集中燃放造成的噪声和空气污染，以及禁限放边界模糊、婚丧嫁娶和未成年人燃放追责不清等问题"
+      ]
+    },
+    {
+      "id": "policy-6ab170ceeec1515b",
+      "title": "开府办函〔2026〕31号开阳县人民政府办公室关于在特定区域和时间禁止燃放烟花爆竹的通知",
+      "sourceName": "开阳县人民政府",
+      "sourceUrl": "https://www.kaiyang.gov.cn/zwgk/zfxxgk/fdzdgk/zcwj/kfbh/202611/t20261130_91152539.html",
+      "sourceId": "gy-kaiyang",
+      "firstSeenAt": "2026-12-25T14:46:05.018Z",
+      "lastVerifiedAt": "2026-12-26T07:00:02.648Z",
+      "verification": "正文已解析",
+      "attachments": [],
+      "bodyExcerpt": "各乡（镇）人民政府，云开街道办、紫兴街道办、硒城街道办：\n《在特定区域和时间禁止燃放烟花爆竹》已经县政府领导同意，现印发给你们，请认真抓好贯彻落实。\n \n \n \n                  开阳县人民政府办公室\n2026年11月25日\n \n \n \n\n  \n在特定区域和时间禁止燃放烟花爆竹的通知\n \n为有效防范烟花爆竹燃放安全事故，保障人民群众生命财产安全，减少噪声和大气环境污染，持续改善县域人居环境，维护社会公共秩序，根据《中华人民共和国治安管理处罚法》《烟花爆竹安全管理条例》《贵阳市烟花爆竹安全管理办法》等法律法规规定，结合我县城区建设发展实际，特制定本通知。\n一、禁放区域\n本县行政区域内，下列地点全年禁止燃放烟花爆竹：\n（一）文物保护单位；\n（二）车站、码头、飞机场等交通枢纽以及铁路线路安全保护区内；\n（三）易燃易爆物品生产、储存单位；\n（四）输变电设施安全保护区内；\n（五）医疗机构、幼儿园、中小学校、敬老院；\n（六）山林、草原等重点防火区；\n（七）文化体育场馆、集贸市场、商场、超市、影（剧）院等人员密集场所及停车场；\n（八）城市道路桥梁（含过街天桥）、隧道、涵洞、地下通道；\n（九）城市地下管网、人防设施等地下空间；\n（十）居民住宅的走廊、楼道、屋顶、阳台、窗口；\n（十一）饮用水水源一级、二级保护区范围内；\n（十二）大气环境监测国控站点周边一公里范围内（每年农历除夕零时至次年正月十五日二十四时除外）；\n（十三）县级以上人民政府规定的禁止燃放烟花爆竹的其他地点。\n二、限放区域\n本县县城建成区划定烟花爆竹限制燃放区域，面积15.3平方公里，具体边界为：东至毛稗田安置小区、黄土坎、金湖路桥、蒋家寨安置小区沿线；南至蒋家寨安置小区、开阳火车站、毛栗山小区、大坪子小区、华兴油脂厂、五中小区、四方田小区、北岭庄园沿线；西至北岭庄园，沿城西环线至磨子冲小区、科技大道隧道口、旧寨、磨料厂小区沿线；北至潮水小区、殡仪馆、白沙井小区、硐上沿线。\n限制燃放区域边界以《开阳县县城烟花爆竹限放区域图》为准。\n三、燃放管控时间\n（一）限制燃放区域内，每年农历除夕零时至次年正月十五日二十四时为允许燃放时段；\n（二）限制燃放区域内，前款规定时段以外的时间，一律禁止燃放烟花爆竹；\n四、大型焰火燃放管理\n举办焰火晚会以及其他大型焰火燃放活动，主办单位应当按照《烟花爆竹安全管理条例》的规定，",
+      "summary": "各乡（镇）人民政府，云开街道办、紫兴街道办、硒城街道办：\n《在特定区域和时间禁止燃放烟花爆竹》已经县政府领导同意，现印发给你们，请认真抓好贯彻落实。\n \n \n \n                  开阳县人民政府办公室\n2026年11月25日\n \n \n \n\n  \n在特定区域和时间禁止燃放烟花爆竹的通知\n \n为有效防范烟花爆竹燃放安全事故，保障人民群众生命财产安全，减少噪声和大气环境污染，持续改善县域人居环境，维护社会公共秩序，根据《中华人民共和国治安管理处",
+      "publishDate": "2026-11-25",
+      "issuingBody": null,
+      "policyLevel": "待核实",
+      "topic": "地下管网",
+      "keyPoints": [
+        "（九）城市地下管网、人防设施等地下空间；"
+      ]
+    },
+    {
+      "id": "policy-gz-20261114-stock-property-meeting",
+      "title": "贵州省存量闲置房地产项目盘活对接会（官方转载报道）",
+      "sourceName": "盘锦市住房和城乡建设局（官方转载）",
+      "sourceUrl": "https://zjj.panjin.gov.cn/2026_11/14_08/content-582522.html",
+      "sourceId": "panjin-housing-repost",
+      "publishDate": "2026-11-14",
+      "issuingBody": "贵州省住房和城乡建设厅（会议组织方）",
+      "policyLevel": "省级政策实施动态（非政策文件）",
+      "topic": "存量房地产盘活、旅居、保障性住房",
+      "summary": "11月10日召开的对接会上，省住建厅发放闲置项目及意向企业两类清单，推动政银企匹配；会议提出探索旅居盘活路径，推进存量商品房收购作保障性住房。报道未公开完整清单或开放报名条件。",
+      "keyPoints": [
+        "探索旅居地产联评联审认定机制。",
+        "两类清单已经在会上发放，但网站报道未附清单；不是公开招募公告。"
+      ],
+      "verification": "2026-12-26 备用搜索核验官方转载报道，非政策文件原文",
+      "attachments": []
+    },
+    {
+      "id": "policy-20260903-renewal-plan",
+      "title": "贵州出台持续推进城市更新行动工作方案（省政府新闻办发布会报道）",
+      "sourceName": "玉屏县融媒体官方门户（动静新闻转载）",
+      "sourceUrl": "https://www.yp.gov.cn/contents/2026/09/03/receive-c3320e5e-9564-45d3-885a-ad5eedda3cce.html",
+      "sourceId": "yp-gov-news",
+      "publishDate": "2026-09-03",
+      "policyLevel": "省级政策报道",
+      "issuingBody": "省政府新闻办发布会；政策文件原文待补",
+      "topic": "城市更新、社会资本、片区运营",
+      "summary": "发布会解读未来五年城市更新工作方案，市场活力类项目鼓励引入社会资本，运营收益平衡须贯穿项目全过程。",
+      "keyPoints": [
+        "低效楼宇、商业街区、旧厂区等市场型更新需关注社会资本参与机制。",
+        "规划、土地、审批及融资四类政策支持。"
+      ],
+      "verification": "2026-12-25 核验官方门户报道；非政策文件原文",
+      "attachments": []
+    },
+    {
+      "id": "policy-20260903-pilot",
+      "title": "贵州“十五五”城市片区更新工作及四处试点（省政府新闻办发布会报道）",
+      "sourceName": "玉屏县融媒体官方门户",
+      "sourceUrl": "https://www.yp.gov.cn/contents/2026/09/03/receive-f16a3b18-2500-4545-ae0f-32a6c9b8ab00.html",
+      "sourceId": "yp-gov-news",
+      "publishDate": "2026-09-03",
+      "policyLevel": "省级政策报道",
+      "issuingBody": "省政府新闻办发布会",
+      "topic": "片区更新、试点运营",
+      "summary": "发布会披露四处试点：贵阳文昌阁、遵义丁字口朝阳、六盘水荷城与安顺顾府街，强调片区策划与持续运营。",
+      "keyPoints": [
+        "四个试点属于政策实施线索，并非招标公告。",
+        "重点关注传统商业、历史文化保护、产业功能等七类片区。"
+      ],
+      "verification": "2026-12-25 核验官方门户报道；非政策文件原文",
+      "attachments": []
+    },
+    {
+      "id": "policy-4d933f4634bfe9d9",
+      "title": "省自然资源厅关于印发《贵州省自然资源 行政处罚裁量权基准实施办法》的通知",
+      "sourceName": "贵州省自然资源厅",
+      "sourceUrl": "https://zrzy.guizhou.gov.cn/wzgb/zwgk/zfxxgk/fdzdgknr/zcwj/fgxwj/202609/t20260903_90816599.html",
+      "sourceId": "gz-zrzy",
+      "firstSeenAt": "2026-12-25T14:46:05.018Z",
+      "lastVerifiedAt": "2026-12-26T07:00:02.648Z",
+      "verification": "正文已解析",
+      "attachments": [
+        {
+          "url": "https://zrzy.guizhou.gov.cn/wzgb/zwgk/zfxxgk/fdzdgknr/zcwj/fgxwj/202609/P020260903563570695546.xlsx",
+          "title": "附件_贵州省自然资源行政处罚裁量权基准(土地类、矿产类、规划类、测绘类) .xlsx"
+        }
+      ],
+      "bodyExcerpt": "省自然资源厅 关于印发《 贵州省自然资源\n行政处罚裁量权基准实施办法 》的通知\n \n \n各市 （ 州 ） 、 贵安新区 自然资源主管部门 ，各 县 （ 市、区 、特区 ） 自然资源主管部门：\n为促进 自然资源领域 依法行政 ， 保护公民、法人或者其他组织的合法权益 ，规范我省自然资源行政处罚裁量权 ， 经 省自然资源厅 2026 年第 16 次厅长办公会议审议通过，现将 《 贵州省自然资源行政处罚裁量权基准实施办法 》 印发给你们，请遵照执行。\n \n \n \n贵州省自然资源厅\n2026 年 8 月 26 日\n \n \n\n贵州 省自然资源行政处罚裁量权基准实施办法\n \n一、总则\n \n第一条   为进一步规范自然资源行政处罚裁量权的行使，促进依法行政，保护公民、法人或者其他组织的合法权益，根据《 中华人民共和国 行政处罚法》 《 自然资源行政处罚办法 》 等规定，结合 本 省 自然资源 执法 实际 ，制定本办法 。\n第二条   本省行政区域内县级以上 自然 资源主管部门查处自然资源违法案件，实施行政处罚，适用本办法。\n第三条   本办法所称自然资源行政处罚裁量权，是指在实施自然资源行政处罚时，根据法律、法规、规章的规定，综合考虑违法事实、性质、情节、手段、社会危害程度、违法行为人主观过错等因素，决定是否给予行政处罚，以及给予行政处罚的具体种类和幅度的权限。\n根据前款规定，将作出行政处罚的依据、违法情形、裁量幅度等进行细化量化，并以特定形式向社会公布并施行的规范，即裁量权基准。\n第四条   行使自然资源行政处罚裁量权，应当遵循合法合理、公平公正、过罚相当、处罚与教育相结合、综合裁量的原则。坚持社会效果和法律效果相统一，平衡执法的力度与温度。\n第五条   行使自然资源行政处罚裁量权时，对于违法主体、性质、情节、社会危害程度等因素相同 或者 相似的案件，适用的处罚种类和处罚幅度应当相同 或者 相近。\n \n二、制定与调整\n \n第六条   贵州省自然资源行政处罚裁量权基准 为本办法的附件， 包括土地、 矿产 、规划、测绘四 个 业务领域 ，是执法 机关 行使行政处罚裁量权的具体标准。\n自然资源行政处罚裁量权基准依据的法律、法规、规章 或者 其他重要因素发生变化的， 应当 及时进行动态调整 ，调整后的裁量权基准应当重新向社会公布 。\n第七条   自然资源行政处罚裁量权基准阶次一般包括：",
+      "summary": "（ 一 ） 符合县级以上政府出台的 民生工程、 产业升级、乡村振兴、城市更新 （ 旧城旧村改造 ） 、发展新质生产力等自然资源政策支持 ，且当事人的行为符合相关政策文件明确规定的适用条件的 ；",
+      "publishDate": "2026-08-26",
+      "issuingBody": null,
+      "policyLevel": "待核实",
+      "topic": "城市更新",
+      "keyPoints": [
+        "（ 一 ） 符合县级以上政府出台的 民生工程、 产业升级、乡村振兴、城市更新 （ 旧城旧村改造 ） 、发展新质生产力等自然资源政策支持 ，且当事人的行为符合相关政策文件明确规定的适用条件的 ；"
+      ]
+    },
+    {
+      "id": "policy-833ed5f9eff3940c",
+      "title": "《贵州省自然资源行政处罚裁量权 基准实施办法》解读",
+      "sourceName": "贵州省自然资源厅",
+      "sourceUrl": "https://zrzy.guizhou.gov.cn/wzgb/zwgk/zfxxgk/fdzdgknr/zcwj/zcjd/202609/t20260903_90816700.html",
+      "sourceId": "gz-zrzy",
+      "firstSeenAt": "2026-12-25T14:46:05.018Z",
+      "lastVerifiedAt": "2026-12-26T07:00:02.648Z",
+      "verification": "正文已解析",
+      "attachments": [],
+      "bodyExcerpt": "《贵州省自然资源行政处罚裁量权\n基准实施办法》 解读\n\n为进一步规范我省各级自然资源主管部门行政处罚裁量权的行使，促进依法行政、合理行政，保护公民、法人或者其他组织的合法权益，根据《中华人民共和国行政处罚法》《自然资源行政处罚办法》等法律法规规定，结合我省自然资源执法实际，贵州省自然资源厅制定了《贵州省自然资源行政处罚裁量权基准实施办法》（以下简称《实施办法》）。现就有关政策内容解读如下 。\n一、 制定 背景 和过程\n自然资源行政处罚涵盖土地、矿产、规划、测绘等多个领域，涉及面广、专业性强、社会影响大。行政处罚裁量权的规范行使，直接关系到执法的公正性和公信力，关系到行政相对人的合法权益保护。原《贵州省自然资源行政处罚裁量权实施办法（试行）》（黔自然资规〔 2022 〕 1 号）已公告失效，需要制定新的规范性文件予以承接。同时，新修订的《中华人民共和国矿产资源法》及 实施 条例对矿产资源管理领域的行政处罚事项作出了重大调整，新增了违反基础性地质调查、压覆矿产资源、缴纳矿业权占用费、矿区生态修复等行政处罚事项，亟需在裁量权基准中予以细化和落地。\n2026 年初，省自然资源厅启动《实施办法》起草工作。《实施办法》初稿形成后，广泛征求了省直有关部门和各市（州）自然资源主管部门的意见；通过省自然资源厅门户网站公开征求社会公众意见；邀请 省有关部门、单位相关负责同志、法律 专家 、行政管理相对人等开展专家 评估论证 ，与法律顾问单位共同开展合法性审查 。在充分吸纳各方意见的基础上 进一步 修改完善，经省自然资源厅厅长办公会审议通过后印发实施。\n二 、主要内容\n（一）创新裁量适用规则。 《实施办法》采用了 “ 正文 + 基准 ” 的形式，《贵州省自然资源行政处罚裁量权基准实施办法》分为总则、制定与调整、规则与适用、附则四个部分，共二十二条；附件为土地、矿产、规划、测绘四个业务领域裁量权基准。正文部分明确了裁量权的定义、行使原则、裁量阶次划分、适用规则和程序要求 ； 附件部分对 自然资源法律法规明确的 91 个 行政处罚事项 ，优化归并为 56 项，实现了“同类归并、大类执法”，同时每个行政处罚 具体裁量标准进行细化和量化，形成了 “ 程序规范 + 实体标准 ” 相结合的完整制度体系。特别是 ， 正文第十四条至第二十条对裁量适用作出了全流程、可操作的制度安排，为执法人员提供了明确办",
+      "summary": "第十二条还将符合县级以上政府出台的民生工程、产业升级、乡村振兴、城市更新等自然资源政策支持的情形，以及受不可抗力、自然灾害、突发事件等影响的情形，作为当事人没有主观过错的考量因素。",
+      "publishDate": "2026-08-26",
+      "issuingBody": null,
+      "policyLevel": "待核实",
+      "topic": "城市更新",
+      "keyPoints": [
+        "第十二条还将符合县级以上政府出台的民生工程、产业升级、乡村振兴、城市更新等自然资源政策支持的情形，以及受不可抗力、自然灾害、突发事件等影响的情形，作为当事人没有主观过错的考量因素"
+      ]
+    }
+  ],
+  "sourceReports": [
+    {
+      "id": "gz-ggzy",
+      "name": "贵州省公共资源交易中心",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://ggzy.guizhou.gov.cn/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-fgw",
+      "name": "贵州省发展改革委",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://fgw.guizhou.gov.cn/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-kjt-news",
+      "name": "贵州省科技厅·科技要闻",
+      "status": "ok",
+      "listPages": 1,
+      "candidates": 15,
+      "parsed": 0,
+      "irrelevant": 15,
+      "detailFailed": 0,
+      "errors": [],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gy-ggzy",
+      "name": "贵阳市公共资源交易中心",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://ggzy.guiyang.gov.cn/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-housing",
+      "name": "贵州省住房和城乡建设厅",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://zfcxjst.guizhou.gov.cn/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gy-gov-notice",
+      "name": "贵阳市人民政府公示公告",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.guiyang.gov.cn/zwgk/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gy-gov-news",
+      "name": "贵阳市人民政府政务动态",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.guiyang.gov.cn/zwgk/zwgkxwdt/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "huaxi-news",
+      "name": "花溪区人民政府新闻动态",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.huaxi.gov.cn/xwzx/hxyw/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "huaxi-notice",
+      "name": "花溪区人民政府通知公告",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.huaxi.gov.cn/xwzx/tzgg/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "nanming-gov",
+      "name": "南明区人民政府门户",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.nanming.gov.cn/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "yunyan-gov",
+      "name": "云岩区人民政府门户",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.yunyan.gov.cn/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "guanshanhu-gov",
+      "name": "观山湖区人民政府门户",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.guanshanhu.gov.cn/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-procurement",
+      "name": "贵州省政府采购网",
+      "status": "needs_review",
+      "listPages": 1,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "未识别到详情链接；可能无公告、页面结构变化或需专用接口"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "cn-procurement",
+      "name": "中国政府采购网地方公告",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.ccgp.gov.cn/cggg/dfgg/: HTTP 403"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gy-housing",
+      "name": "贵阳市住房和城乡建设局",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://zfcxjsj.guiyang.gov.cn/: ENOTFOUND"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gy-en-urban",
+      "name": "贵阳市政府英文站住建栏目",
+      "status": "partial",
+      "listPages": 1,
+      "candidates": 7,
+      "parsed": 0,
+      "irrelevant": 6,
+      "detailFailed": 1,
+      "errors": [
+        "https://english.guiyang.gov.cn/zhujianju/2026-03/06/c_1165312.htm: 详情正文不足或动态页面"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "court-reorg",
+      "name": "全国企业破产重整案件信息网",
+      "status": "needs_review",
+      "listPages": 1,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "未识别到详情链接；可能无公告、页面结构变化或需专用接口"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-gov-policy",
+      "name": "贵州省人民政府政策文件",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.guizhou.gov.cn/zwgk/zcwj/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-housing-policy",
+      "name": "贵州省住房和城乡建设厅政策",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://zfcxjst.guizhou.gov.cn/zwgk/xxgkml/zcwj/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gy-gov-policy",
+      "name": "贵阳市人民政府政策文件",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.guiyang.gov.cn/zwgk/zcwj/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gy-gov-meeting",
+      "name": "贵阳市人民政府会议动态",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.guiyang.gov.cn/zwgk/zwgkxwdt/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-gov-news",
+      "name": "贵州省人民政府新闻动态",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.guizhou.gov.cn/home/gzyw/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-drc-news",
+      "name": "贵州省发展改革委政务要闻",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://drc.guizhou.gov.cn/xwzx/zwyw/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "huaxi-policy",
+      "name": "花溪区人民政府政策文件",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 https://www.huaxi.gov.cn/zwgkgb/: ETIMEDOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-tender",
+      "name": "贵州省招标投标公共服务平台",
+      "status": "failed",
+      "listPages": 0,
+      "candidates": 0,
+      "parsed": 0,
+      "irrelevant": 0,
+      "detailFailed": 0,
+      "errors": [
+        "列表 http://ztb.guizhou.gov.cn/: UND_ERR_CONNECT_TIMEOUT"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-zrzy",
+      "name": "贵州省自然资源厅",
+      "status": "partial",
+      "listPages": 1,
+      "candidates": 57,
+      "parsed": 2,
+      "irrelevant": 52,
+      "detailFailed": 3,
+      "errors": [
+        "https://zrzy.guizhou.gov.cn/wzgb/gzcy/hygq/202610/t20261026_91028469.html: 详情正文不足或动态页面",
+        "https://zrzy.guizhou.gov.cn/wzgb/xwzx/xtyw1/202612/t20261224_91234673.html: 详情正文不足或动态页面",
+        "https://zrzy.guizhou.gov.cn/wzgb/gzcy/hygq/202610/t20261026_91028455.html: 详情正文不足或动态页面"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gy-kaiyang",
+      "name": "开阳县人民政府",
+      "status": "ok",
+      "listPages": 1,
+      "candidates": 50,
+      "parsed": 3,
+      "irrelevant": 47,
+      "detailFailed": 0,
+      "errors": [],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "gz-jgsw",
+      "name": "贵州省机关事务管理局·省级要闻",
+      "status": "partial",
+      "listPages": 1,
+      "candidates": 15,
+      "parsed": 1,
+      "irrelevant": 12,
+      "detailFailed": 2,
+      "errors": [
+        "http://jgsw.guizhou.gov.cn/xwzxx/szyw/202612/t20261207_91183407.html: 详情正文不足或动态页面",
+        "http://jgsw.guizhou.gov.cn/xwzxx/szyw/202612/t20261218_91220354.html: 详情正文不足或动态页面"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    },
+    {
+      "id": "yp-gov-news",
+      "name": "玉屏县融媒体官方门户",
+      "status": "partial",
+      "listPages": 1,
+      "candidates": 95,
+      "parsed": 0,
+      "irrelevant": 46,
+      "detailFailed": 14,
+      "errors": [
+        "达到详情处理上限，仍有 35 条待抓取",
+        "https://www.yp.gov.cn/contents/2023/05/22/4f7ece20-6a5b-4b4c-8ac2-3e9ac8a25c42.html: 详情正文不足或动态页面",
+        "https://www.yp.gov.cn/contents/2026/12/21/receive-f4d554bb-ca14-4951-aa1d-b4b440f0276e.html: 详情正文不足或动态页面",
+        "https://www.yp.gov.cn/contents/2023/11/24/receive-2d812f7d-bcde-4d24-a209-09426bfa5c6e.html: 详情正文不足或动态页面",
+        "https://www.yp.gov.cn/contents/2021/08/30/receive-8dfd694d-2cd8-44d7-b032-cb2ea5065dee.html: 详情正文不足或动态页面",
+        "https://www.yp.gov.cn/contents/2021/08/30/receive-ab152843-2abe-4882-b59b-1477fd08e89c.html: 详情正文不足或动态页面",
+        "https://www.yp.gov.cn/contents/2021/08/30/receive-ca9fcdbb-c4b5-4902-a86b-f3253eda292e.html: 详情正文不足或动态页面",
+        "https://www.yp.gov.cn/contents/2025/05/08/receive-9ec21d44-eb96-449d-b2d0-1b422552cf49.html: 详情正文不足或动态页面"
+      ],
+      "checkedAt": "2026-12-26T07:00:02.648Z"
+    }
+  ],
+  "run": {
+    "checked": 29,
+    "ok": 2,
+    "partial": 4,
+    "failed": 21,
+    "needsReview": 2,
+    "fallbackVerified": 6,
+    "newProjects": 0,
+    "newPolicies": 0,
+    "changed": 0,
+    "limited": false
+  }
+}
