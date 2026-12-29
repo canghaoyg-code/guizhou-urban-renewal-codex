@@ -92,6 +92,76 @@
       ],
       "verification": "2026-12-27 备用搜索核验官方原文",
       "attachments": []
+    },
+    {
+      "id": "project-court-20261130-hengda-commercial",
+      "title": "贵阳恒大商业管理有限公司重整投资人招募（报名已截止）",
+      "sourceName": "全国企业破产重整案件信息网",
+      "sourceUrl": "https://pccz.court.gov.cn/pcgg/ggxq?id=1f47cedcde38474fb5bae027ca89604f",
+      "sourceId": "court-reorg",
+      "disclosureDate": "2026-11-30",
+      "city": "贵阳市",
+      "district": "观山湖区",
+      "projectType": "存量商业运营资源盘活 / 破产重整",
+      "ownerUnit": "贵阳恒大商业管理有限公司管理人",
+      "address": "观山湖区（登记地，具体资产范围待核）",
+      "currentStatus": "12月15日公告延期至12月25日；截至2026-12-29未查到再次延期，报名已截止",
+      "landUse": "未披露具体土地或物业权属",
+      "renewalScope": "商业物业管理、经营性物业租赁及商户资源；整体重整，原则上不拆分核心业务",
+      "budget": null,
+      "deadline": "2026-12-25 17:00（北京时间，已过）",
+      "summary": "法院平台公开原招募与延期公告。可通过股权及承接经营业务参与整体重整，要求持续运营和履约能力；并非单独物业出租招商。资产、负债、租赁合同及权利负担以尽调及审计为准。缺少再延期依据，不可视为仍可报名。",
+      "details": [
+        {
+          "label": "案件编号",
+          "value": "（2026）黔01破申220号"
+        },
+        {
+          "label": "延期公告",
+          "value": "https://pccz.court.gov.cn/pcgg/ggxq?id=06dae913c1344180b371887884ec2a72"
+        },
+        {
+          "label": "债权人会议",
+          "value": "原公告列2027-01-11 09:30，后续安排以管理人通知为准"
+        }
+      ],
+      "verification": "2026-12-29 备用搜索核验官方原文及延期公告",
+      "attachments": []
+    },
+    {
+      "id": "project-court-20261130-shunxi-commercial",
+      "title": "贵阳顺熙商业管理有限公司重整投资人招募（报名已截止）",
+      "sourceName": "全国企业破产重整案件信息网",
+      "sourceUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=d25abf32965049f2a16976020b0bd72d",
+      "sourceId": "court-reorg",
+      "disclosureDate": "2026-11-30",
+      "city": "贵阳市",
+      "district": "观山湖区",
+      "projectType": "存量商业运营资源盘活 / 破产重整",
+      "ownerUnit": "贵阳顺熙商业管理有限公司管理人",
+      "address": "观山湖区（登记地，具体资产范围待核）",
+      "currentStatus": "12月15日公告延期至12月25日；截至2026-12-29未查到再次延期，报名已截止",
+      "landUse": "未披露具体土地或物业权属",
+      "renewalScope": "商业物业管理、经营性物业租赁及商户资源；整体重整，原则上不拆分核心业务",
+      "budget": null,
+      "deadline": "2026-12-25 17:00（北京时间，已过）",
+      "summary": "法院平台公开原招募与延期公告。可通过股权及承接经营业务参与整体重整，要求持续运营和履约能力；并非单独物业出租招商。资产、负债、租赁合同及权利负担以尽调及审计为准。缺少再延期依据，不可视为仍可报名。",
+      "details": [
+        {
+          "label": "案件编号",
+          "value": "（2026）黔01破申221号"
+        },
+        {
+          "label": "延期公告",
+          "value": "https://pccz.court.gov.cn/pcgg/ggxq?id=858fb849733f49ec8792dcfd984aa120"
+        },
+        {
+          "label": "债权人会议",
+          "value": "原公告列2027-01-11 14:30，后续安排以管理人通知为准"
+        }
+      ],
+      "verification": "2026-12-29 备用搜索核验官方原文及延期公告",
+      "attachments": []
     }
   ],
   "policies": [
