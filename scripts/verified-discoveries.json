@@ -162,6 +162,142 @@
       ],
       "verification": "2026-12-29 备用搜索核验官方原文及延期公告",
       "attachments": []
+    },
+    {
+      "sourceName": "贵州阳光产权交易所",
+      "sourceId": "gz-prechina",
+      "disclosureDate": "2026-12-25",
+      "verification": "2026-12-30 备用搜索核验官方原文",
+      "attachments": [],
+      "city": "贵阳市",
+      "district": "清镇市",
+      "ownerUnit": "贵州迈达盛集团有限公司",
+      "address": "清镇市站街镇贵州化肥厂",
+      "currentStatus": "挂牌期内；截至2026-12-30未发现关联变更公告",
+      "deadline": "2026-12-31 17:00（北京时间，交易保证金到账截止；无合格申请者可顺延）",
+      "id": "project-prechina-dscq202685281539158",
+      "title": "贵州迈达盛集团有限公司C地块（原贵化编织袋厂）招租",
+      "sourceUrl": "https://www.prechina.net/project/project52998.html",
+      "projectType": "旧厂区存量资产盘活 / 限定用途租赁",
+      "landUse": "充电桩建设用地、仓储物流用地",
+      "renewalScope": "5696㎡，租期8年，限充电桩建设用地、仓储物流用地",
+      "budget": null,
+      "summary": "挂牌租金75187元/年，不是投资总额；按季预付，无免租期，第5至8年期间租金上浮2%。未经允许不得变更用途，禁止转租分租，现场踏勘、装修及设施改造等由承租人承担，遇城市改造等导致合同不能履行的公告约定不予补偿。并非物业服务委托合同。",
+      "details": [
+        {
+          "label": "项目编号",
+          "value": "DSCQ202685281539158"
+        },
+        {
+          "label": "挂牌年租金",
+          "value": "75187元/年"
+        },
+        {
+          "label": "保证金",
+          "value": "交易保证金1.5万元，租赁押金5000元；不得视为全部投入"
+        }
+      ]
+    },
+    {
+      "sourceName": "贵州阳光产权交易所",
+      "sourceId": "gz-prechina",
+      "disclosureDate": "2026-12-25",
+      "verification": "2026-12-30 备用搜索核验官方原文",
+      "attachments": [],
+      "city": "贵阳市",
+      "district": "清镇市",
+      "ownerUnit": "贵州迈达盛集团有限公司",
+      "address": "清镇市站街镇贵州化肥厂",
+      "currentStatus": "挂牌期内；截至2026-12-30未发现关联变更公告",
+      "deadline": "2026-12-31 17:00（北京时间，交易保证金到账截止；无合格申请者可顺延）",
+      "id": "project-prechina-dscq20266a0b1539178",
+      "title": "贵州迈达盛集团有限公司贵化足球场招租",
+      "sourceUrl": "https://www.prechina.net/project/project52996.html",
+      "projectType": "存量公共休闲设施 / 限定用途租赁",
+      "landUse": "休闲娱乐设施",
+      "renewalScope": "6414㎡，租期8年，限休闲娱乐设施",
+      "budget": null,
+      "summary": "挂牌租金84665元/年，不是投资总额；按季预付，无免租期，第5至8年期间租金上浮2%。未经允许不得变更用途，禁止转租分租，现场踏勘、装修及设施改造等由承租人承担，遇城市改造等导致合同不能履行的公告约定不予补偿。并非物业服务委托合同。",
+      "details": [
+        {
+          "label": "项目编号",
+          "value": "DSCQ20266A0B1539178"
+        },
+        {
+          "label": "挂牌年租金",
+          "value": "84665元/年"
+        },
+        {
+          "label": "保证金",
+          "value": "交易保证金1.5万元，租赁押金5000元；不得视为全部投入"
+        }
+      ]
+    },
+    {
+      "sourceName": "贵州阳光产权交易所",
+      "sourceId": "gz-prechina",
+      "disclosureDate": "2026-12-25",
+      "verification": "2026-12-30 备用搜索核验官方原文",
+      "attachments": [],
+      "city": "贵阳市",
+      "district": "清镇市",
+      "ownerUnit": "贵州迈达盛集团有限公司",
+      "address": "清镇市站街镇贵州化肥厂",
+      "currentStatus": "挂牌期内；截至2026-12-30未发现关联变更公告",
+      "deadline": "2026-12-31 17:00（北京时间，交易保证金到账截止；无合格申请者可顺延）",
+      "id": "project-prechina-dscq2026ec211539160",
+      "title": "贵州迈达盛集团有限公司贵化游泳池招租",
+      "sourceUrl": "https://www.prechina.net/project/project52995.html",
+      "projectType": "存量公共休闲设施 / 限定用途租赁",
+      "landUse": "游泳池",
+      "renewalScope": "2790㎡，租期8年，限游泳池",
+      "budget": null,
+      "summary": "挂牌租金72177元/年，不是投资总额；按季预付，无免租期，第5至8年期间租金上浮2%。未经允许不得变更用途，禁止转租分租，现场踏勘、装修及设施改造等由承租人承担，遇城市改造等导致合同不能履行的公告约定不予补偿。并非物业服务委托合同。",
+      "details": [
+        {
+          "label": "项目编号",
+          "value": "DSCQ2026EC211539160"
+        },
+        {
+          "label": "挂牌年租金",
+          "value": "72177元/年"
+        },
+        {
+          "label": "保证金",
+          "value": "交易保证金1.5万元，租赁押金5000元；不得视为全部投入"
+        }
+      ]
+    },
+    {
+      "sourceName": "贵州阳光产权交易所",
+      "sourceId": "gz-prechina",
+      "disclosureDate": "2026-12-25",
+      "verification": "2026-12-30 备用搜索核验官方原文",
+      "attachments": [],
+      "id": "project-prechina-gp-d-zl-2026444",
+      "title": "铜仁黄土街经营业态经营权（第十七批）招商项目",
+      "sourceUrl": "https://www.prechina.net/project/project53001.html",
+      "city": "铜仁市",
+      "district": "碧江区",
+      "projectType": "商业街区经营权招商",
+      "ownerUnit": "公告招商方（以合同为准）",
+      "address": "碧江区锦江西路黄土街5号楼",
+      "currentStatus": "公告所列挂牌期已过；无合格承租方可顺延5个工作日，目前未核实延期",
+      "landUse": "餐饮限定用途",
+      "renewalScope": "一处商业标的760㎡（首层166㎡、二层594㎡），租期3年",
+      "budget": null,
+      "deadline": "2026-12-29 17:00（北京时间，原保证金截止，已过）",
+      "summary": "报价区间26–33元/㎡/月，免租期6–14个月、装修期1–3个月，需与招商方协商；另有商业公共费用5元/㎡/月。现状出租，未经书面同意不得转租或改变业态，装修投入不补偿。仅历史补录，不能据此认定仍可报名。",
+      "details": [
+        {
+          "label": "项目编号",
+          "value": "GP-D-ZL-2026444"
+        },
+        {
+          "label": "原公告保证金",
+          "value": "8000元（交易保证金）"
+        }
+      ]
     }
   ],
   "policies": [
