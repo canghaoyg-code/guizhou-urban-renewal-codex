@@ -173,8 +173,8 @@
       "district": "清镇市",
       "ownerUnit": "贵州迈达盛集团有限公司",
       "address": "清镇市站街镇贵州化肥厂",
-      "currentStatus": "挂牌期内；截至2026-12-30未发现关联变更公告",
-      "deadline": "2026-12-31 17:00（北京时间，交易保证金到账截止；无合格申请者可顺延）",
+      "currentStatus": "原报名及保证金截止已过；截至2027-01-01未核实顺延或成交，不作为当前可报名项目",
+      "deadline": "2026-12-31 17:00（北京时间，原交易保证金到账截止已过；顺延未核实）",
       "id": "project-prechina-dscq202685281539158",
       "title": "贵州迈达盛集团有限公司C地块（原贵化编织袋厂）招租",
       "sourceUrl": "https://www.prechina.net/project/project52998.html",
@@ -208,8 +208,8 @@
       "district": "清镇市",
       "ownerUnit": "贵州迈达盛集团有限公司",
       "address": "清镇市站街镇贵州化肥厂",
-      "currentStatus": "挂牌期内；截至2026-12-30未发现关联变更公告",
-      "deadline": "2026-12-31 17:00（北京时间，交易保证金到账截止；无合格申请者可顺延）",
+      "currentStatus": "原报名及保证金截止已过；截至2027-01-01未核实顺延或成交，不作为当前可报名项目",
+      "deadline": "2026-12-31 17:00（北京时间，原交易保证金到账截止已过；顺延未核实）",
       "id": "project-prechina-dscq20266a0b1539178",
       "title": "贵州迈达盛集团有限公司贵化足球场招租",
       "sourceUrl": "https://www.prechina.net/project/project52996.html",
@@ -243,8 +243,8 @@
       "district": "清镇市",
       "ownerUnit": "贵州迈达盛集团有限公司",
       "address": "清镇市站街镇贵州化肥厂",
-      "currentStatus": "挂牌期内；截至2026-12-30未发现关联变更公告",
-      "deadline": "2026-12-31 17:00（北京时间，交易保证金到账截止；无合格申请者可顺延）",
+      "currentStatus": "原报名及保证金截止已过；截至2027-01-01未核实顺延或成交，不作为当前可报名项目",
+      "deadline": "2026-12-31 17:00（北京时间，原交易保证金到账截止已过；顺延未核实）",
       "id": "project-prechina-dscq2026ec211539160",
       "title": "贵州迈达盛集团有限公司贵化游泳池招租",
       "sourceUrl": "https://www.prechina.net/project/project52995.html",
@@ -405,6 +405,41 @@
         {
           "label": "开业节点",
           "value": "主场地不晚于2027-06-30，Livehouse及商业配套不晚于2027-09-30"
+        }
+      ]
+    },
+    {
+      "sourceName": "贵州阳光产权交易所",
+      "sourceId": "gz-prechina",
+      "disclosureDate": "2026-12-31",
+      "verification": "2027-01-01 备用搜索核验官方原文",
+      "attachments": [],
+      "id": "project-prechina-dscq20262fc61542803",
+      "title": "贵阳市云岩区宝山北路368号报刊社11号门面招租",
+      "sourceUrl": "https://www.prechina.net/project/project53128.html",
+      "city": "贵阳市",
+      "district": "公告标题云岩区，正文南明区，待核实",
+      "projectType": "既有闲置商业用房 / 小额资产招租",
+      "ownerUnit": "贵州日报报刊社",
+      "address": "公告标题宝山北路368号，正文386号1幢1层11号，须现场核实",
+      "currentStatus": "挂牌期内；截至2027-01-01原公告未见关联公告",
+      "landUse": "符合国家及地方规定的用途",
+      "renewalScope": "64.49㎡，临街一层，约1984年建成；租期3年",
+      "budget": null,
+      "deadline": "2027-01-07 17:00（北京时间，交易保证金到账截止）",
+      "summary": "闲置门面现状招租，挂牌年租61910.40元、季付、免租15日，租赁押金5160元、交易保证金1万元。装修及维修由承租方承担，禁止转租分租，城市改造导致合同无法履行的补偿风险须审查。标题与正文地址及区县不一致，必须踏勘核实。",
+      "details": [
+        {
+          "label": "项目编号",
+          "value": "DSCQ20262FC61542803"
+        },
+        {
+          "label": "租金及保证金",
+          "value": "年租61910.40元；季付；交易保证金10000元，租赁押金5160元"
+        },
+        {
+          "label": "主要风险",
+          "value": "标题与正文地址不一致；旧房现状、消防、装修、城市改造退出条款待核实"
         }
       ]
     }
